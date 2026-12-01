@@ -1,5 +1,6 @@
 # freightdataus (development version)
 
+* Updated the maintainer email address to dev@uchidamizuki.com.
 * Initial version with the Commodity Flow Survey Public Use File for 2012, 2017, and 2022.
 * `cfs_flow_get()` returns weighted origin-destination flows between states or CFS Areas, by commodity and optionally by mode.
 * `cfs_flow_target()`, `cfs_pair_target()`, `cfs_shipment_target()`, `cfs_zone_boundary_target()`, and `cfs_zone_target()` (and their `_raw()` variants) declare targets that read the data inside a targets pipeline.
